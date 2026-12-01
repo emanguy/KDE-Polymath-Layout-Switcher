@@ -1,0 +1,14 @@
+[Unit]
+Description=KDE Input Method & Keyboard Layout Monitor for Flux Polymath
+After=graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/kde_input_method_monitor.sh
+Restart=on-failure
+RestartSec=5s
+Environment=PATH=/usr/local/bin:/usr/bin:/bin
+
+[Install]
+WantedBy=graphical-session.target default.target
