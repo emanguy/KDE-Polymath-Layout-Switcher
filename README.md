@@ -35,13 +35,10 @@ A lightweight shell script that monitors the active keyboard layout/input method
    ```
 
 2. Copy the shell script to ~/.local/bin/ and make sure it's executable
-```bash
-```bash
+   ```bash
    chmod u+x ./kde_input_method_monitor.sh
    cp ./kde_input_method_monitor.sh ~/.local/bin/
-
-```
-```
+   ```
 
 3. Link or copy the service file into the systemd user directory:
    ```bash
